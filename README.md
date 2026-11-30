@@ -17,14 +17,26 @@ student, tech-savvy pc enthusiast, and vibecoder. i know basic python and i'm di
   <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=swift" alt="swift" width="48" height="48" />
   </a>
-  <a href="https://about.gitlab.com/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=gitlab" alt="gitlab" width="48" height="48" />
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=html" alt="html" width="48" height="48" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=css" alt="css" width="48" height="48" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="48" height="48" />
+  </a>
+  <a href="https://github.com" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=github" alt="github" width="48" height="48" />
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=vscode" alt="vs code" width="48" height="48" />
   </a>
 </p>
 
-* **languages:** python (basics), swift
+* **languages:** python (basics), swift, html, css, js
+* **tools:** github, codex, antigravity, vs code
 * **interests:** cybersecurity, osint, pc hardware & tweaking
-* **tools:** gitlab, git, linux
 
 ---
 
