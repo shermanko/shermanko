@@ -4,7 +4,7 @@
 
 ## about
 
-student, tech-savvy pc enthusiast, and vibecoder. i know basic python and i'm diving deep into cybersecurity. i love cookies.
+Student, tech-savvy PC enthusiast, and vibe coder. I know the basics of Python and I'm diving deep into cybersecurity. Oh, and I love cookies.
 
 ---
 
@@ -43,3 +43,13 @@ student, tech-savvy pc enthusiast, and vibecoder. i know basic python and i'm di
 ## my stuff
 
 * **[FullGram](https://github.com/shermanko/FullGram)** — my best project: a custom modified telegram client for iOS with ghost mode and extra features
+
+---
+
+## support / donate
+
+if you like my work or want to buy me some cookies:
+
+* **Ethereum:** `0xc68A28E292e24B3CF4CF363e64Ea669B59f0c27d`
+* **Solana:** `AAs5ZRQoZyw3RJGq8h1FPvAWoPfMF8yeZNFRgYja6MUZ`
+* **Tron:** `TRDeNXbYbHTMFZTroR8n6WMWZJrgwvdu25`
