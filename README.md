@@ -43,7 +43,7 @@ Student, tech-savvy PC enthusiast, and vibe coder. I know the basics of Python a
 ## my stuff
 
 * **[FullGram](https://github.com/shermanko/FullGram)** — my best project: a custom modified telegram client for iOS with ghost mode and extra features
-
+* **[LOsint (LOVEOSINT)](https://github.com/shermanko/LOsint)** — an OSINT toolkit for phone numbers, emails, usernames, IPs, and domains, with terminal and local web interfaces, AI chat, and JSON reports
 ---
 
 ## support / donate
