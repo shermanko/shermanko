@@ -4,8 +4,7 @@
 
 ## about
 
-Student, tech-savvy PC enthusiast, and vibe coder. I know the basics of Python and I'm diving deep into cybersecurity. Oh, and I love cookies.
-
+student, building random projects with no specific direction yet. mostly python, swift, and a bit of web stuff. also into cybersecurity, osint, and pc hardware tweaking.
 ---
 
 ## what i use
