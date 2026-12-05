@@ -24,6 +24,9 @@ student, building random projects with no specific direction yet. mostly python,
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=js" alt="javascript" width="48" height="48" />
+    <a href="https://archlinux.org/" target="_blank" rel="noreferrer">
+  <img src="https://skillicons.dev/icons?i=arch" alt="Arch Linux" width="48" height="48" />
+</a>
   </a>
   <a href="https://github.com" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=github" alt="github" width="48" height="48" />
