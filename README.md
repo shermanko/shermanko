@@ -46,6 +46,7 @@ student, building random projects with no specific direction yet. mostly python,
 
 * **[FullGram](https://github.com/shermanko/FullGram)** — my best project: a custom modified telegram client for iOS with ghost mode and extra features
 * **[LOsint (LOVEOSINT)](https://github.com/shermanko/LOsint)** — an OSINT toolkit for phone numbers, emails, usernames, IPs, and domains, with terminal and local web interfaces, AI chat, and JSON reports
+* **[Cocon Node](https://github.com/shermanko/Cocon-Node)** — a visual node-based workspace for building and organizing connected ideas
 ---
 
 ## support / donate
