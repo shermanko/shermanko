@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./banner.jpg" alt="shermanko banner" width="100%" />
-</div>
+
 
 ## about
 
